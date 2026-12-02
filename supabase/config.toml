@@ -1,0 +1,5 @@
+project_id = "teamup"
+
+# The database calls this function with its own secret (x-push-secret), not a user login.
+[functions.push]
+verify_jwt = false
